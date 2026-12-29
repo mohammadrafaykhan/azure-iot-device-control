@@ -67,7 +67,7 @@ Exit codes: `0` success, `1` operation failed, `2` invalid input or configuratio
 
 ## Verified live
 
-Run end to end against a real F1 hub on 2026-11-18, then torn down. Output is from that
+Run end to end against a real F1 hub on 2026-11-18. Output is from that
 run; filtered views of the twin are marked as excerpts.
 
 | | Result |
